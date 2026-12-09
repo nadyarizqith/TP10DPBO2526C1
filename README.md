@@ -62,6 +62,6 @@ README.md
 4. Buka `http://localhost/project/` (atau `http://localhost:8000`).
 
 ## 7. Dokumentasi
-
+<video controls src="dokumentasi/Data Grup - K-Agency - Google Chrome 2026-12-09 21-34-17.mp4" title="Title"></video>
 
 ver yt: https://youtu.be/xnwkh2o6yns
