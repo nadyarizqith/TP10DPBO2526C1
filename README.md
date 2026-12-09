@@ -1,4 +1,4 @@
-# TP10DPBO2526C… – K-Agency (MVVM PHP Native)
+# TP10DPBO2526C1  - K-Agency (MVVM PHP Native)
 
 Saya Nadya Rizqitha Salsabila dengan NIM 25009991 mengerjakan Tugas Praktikum 10 dalam mata kuliah Desain dan Pemrograman Berbasis Objek untuk keberkahanNya maka saya tidak melakukan kecurangan seperti yang telah dispesifikasikan. Aamiin.
 
@@ -67,4 +67,4 @@ anggota: ![alt text](<dokumentasi/Screenshot 2026-12-09 222943.png>) ![alt text]
 album: ![alt text](<dokumentasi/Screenshot 2026-12-09 223034.png>)
 agensi: ![alt text](<dokumentasi/Screenshot 2026-12-09 223043.png>)
 
-record ver yt (karna gabisa upload video ke github): https://youtu.be/xnwkh2o6yns
+record ver yt (bcs gabisa up video ke github): https://www.youtube.com/watch?v=xnwkh2o6yns
