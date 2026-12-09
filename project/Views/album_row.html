@@ -1,0 +1,14 @@
+<tr>
+    <td>{{no}}</td>
+    <td><strong>{{judul}}</strong></td>
+    <td>{{nama_grup}}</td>
+    <td>{{tahun_rilis}}</td>
+    <td><span class="badge jenis">{{jenis}}</span></td>
+    <td class="aksi">
+        <a class="btn btn-edit" href="index.php?entity=album&amp;action=edit&amp;id={{id}}">Edit</a>
+        <form class="inline" method="post" action="index.php?entity=album&amp;action=delete" onsubmit="return confirm('Hapus album ini?');">
+            <input type="hidden" name="id" value="{{id}}">
+            <button class="btn btn-danger" type="submit">Hapus</button>
+        </form>
+    </td>
+</tr>

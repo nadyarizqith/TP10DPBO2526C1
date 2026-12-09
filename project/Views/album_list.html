@@ -1,0 +1,17 @@
+<section class="card">
+    <div class="head">
+        <h1>Daftar Album</h1>
+        <a class="btn btn-primary" href="index.php?entity=album&amp;action=create">+ Tambah Album</a>
+    </div>
+    <div class="scroll">
+        <table>
+            <thead>
+                <tr><th>No</th><th>Judul</th><th>Grup</th><th>Tahun Rilis</th><th>Jenis</th><th class="aksi">Aksi</th></tr>
+            </thead>
+            <tbody>
+                {{ROWS}}
+            </tbody>
+        </table>
+    </div>
+    <p class="total">Total album: <strong>{{total}}</strong></p>
+</section>

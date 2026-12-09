@@ -1,0 +1,17 @@
+<section class="card">
+    <div class="head">
+        <h1>Daftar Anggota &amp; Trainee</h1>
+        <a class="btn btn-primary" href="index.php?entity=anggota&amp;action=create">+ Tambah Anggota</a>
+    </div>
+    <div class="scroll">
+        <table>
+            <thead>
+                <tr><th>No</th><th>Nama</th><th>Posisi</th><th>Status</th><th>Grup</th><th>Lama Trainee</th><th class="aksi">Aksi</th></tr>
+            </thead>
+            <tbody>
+                {{ROWS}}
+            </tbody>
+        </table>
+    </div>
+    <p class="total">Total anggota &amp; trainee: <strong>{{total}}</strong></p>
+</section>

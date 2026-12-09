@@ -1,0 +1,17 @@
+<section class="card">
+    <div class="head">
+        <h1>Daftar Agensi</h1>
+        <a class="btn btn-primary" href="index.php?entity=agensi&amp;action=create">+ Tambah Agensi</a>
+    </div>
+    <div class="scroll">
+        <table>
+            <thead>
+                <tr><th>No</th><th>Nama Agensi</th><th>Tahun Berdiri</th><th>Kota</th><th class="aksi">Aksi</th></tr>
+            </thead>
+            <tbody>
+                {{ROWS}}
+            </tbody>
+        </table>
+    </div>
+    <p class="total">Total agensi: <strong>{{total}}</strong></p>
+</section>

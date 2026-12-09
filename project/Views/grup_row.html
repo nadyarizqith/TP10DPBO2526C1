@@ -1,0 +1,15 @@
+<tr>
+    <td>{{no}}</td>
+    <td><strong>{{nama_grup}}</strong></td>
+    <td>{{nama_agensi}}</td>
+    <td>{{tahun_debut}} <span class="muted">({{usia_grup}})</span></td>
+    <td>{{konsep}}</td>
+    <td>{{jumlah_anggota}} orang</td>
+    <td class="aksi">
+        <a class="btn btn-edit" href="index.php?entity=grup&amp;action=edit&amp;id={{id}}">Edit</a>
+        <form class="inline" method="post" action="index.php?entity=grup&amp;action=delete" onsubmit="return confirm('Hapus grup ini?');">
+            <input type="hidden" name="id" value="{{id}}">
+            <button class="btn btn-danger" type="submit">Hapus</button>
+        </form>
+    </td>
+</tr>

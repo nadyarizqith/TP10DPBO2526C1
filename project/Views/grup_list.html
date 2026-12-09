@@ -1,0 +1,17 @@
+<section class="card">
+    <div class="head">
+        <h1>Daftar Grup</h1>
+        <a class="btn btn-primary" href="index.php?entity=grup&amp;action=create">+ Tambah Grup</a>
+    </div>
+    <div class="scroll">
+        <table>
+            <thead>
+                <tr><th>No</th><th>Nama Grup</th><th>Agensi</th><th>Debut</th><th>Konsep</th><th>Anggota</th><th class="aksi">Aksi</th></tr>
+            </thead>
+            <tbody>
+                {{ROWS}}
+            </tbody>
+        </table>
+    </div>
+    <p class="total">Total grup: <strong>{{total}}</strong></p>
+</section>

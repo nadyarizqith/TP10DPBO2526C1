@@ -1,0 +1,13 @@
+<tr>
+    <td>{{no}}</td>
+    <td>{{nama_agensi}}</td>
+    <td>{{tahun_berdiri}}</td>
+    <td>{{kota}}</td>
+    <td class="aksi">
+        <a class="btn btn-edit" href="index.php?entity=agensi&amp;action=edit&amp;id={{id}}">Edit</a>
+        <form class="inline" method="post" action="index.php?entity=agensi&amp;action=delete" onsubmit="return confirm('Hapus agensi ini?');">
+            <input type="hidden" name="id" value="{{id}}">
+            <button class="btn btn-danger" type="submit">Hapus</button>
+        </form>
+    </td>
+</tr>

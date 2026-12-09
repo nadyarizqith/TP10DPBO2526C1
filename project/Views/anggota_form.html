@@ -1,0 +1,34 @@
+<section class="card narrow">
+    <h1>{{judul}}</h1>
+    <form method="post" action="index.php?entity=anggota&amp;action={{action}}">
+        <input type="hidden" name="id" value="{{id}}">
+
+        <label for="nama_panggung">Nama Panggung</label>
+        <input type="text" id="nama_panggung" name="nama_panggung" value="{{nama_panggung}}" required>
+
+        <label for="nama_asli">Nama Asli</label>
+        <input type="text" id="nama_asli" name="nama_asli" value="{{nama_asli}}" required>
+
+        <label for="posisi">Posisi</label>
+        <input type="text" id="posisi" name="posisi" placeholder="mis. Main Vocal, Rapper" value="{{posisi}}" required>
+
+        <label for="tahun_masuk_trainee">Tahun Masuk Trainee</label>
+        <input type="number" id="tahun_masuk_trainee" name="tahun_masuk_trainee" min="1990" step="1" value="{{tahun_masuk_trainee}}" required>
+
+        <label for="status">Status</label>
+        <select id="status" name="status" required>
+            {{OPTIONS_STATUS}}
+        </select>
+
+        <label for="id_grup">Grup</label>
+        <select id="id_grup" name="id_grup">
+            {{OPTIONS_GRUP}}
+        </select>
+        <p class="hint">Grup wajib diisi untuk status Debut. Untuk Trainee, grup akan dikosongkan otomatis.</p>
+
+        <div class="actions">
+            <button class="btn btn-primary" type="submit">{{submit}}</button>
+            <a class="btn" href="index.php?entity=anggota">Batal</a>
+        </div>
+    </form>
+</section>

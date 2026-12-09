@@ -1,0 +1,25 @@
+<section class="card narrow">
+    <h1>{{judul}}</h1>
+    <form method="post" action="index.php?entity=grup&amp;action={{action}}">
+        <input type="hidden" name="id" value="{{id}}">
+
+        <label for="nama_grup">Nama Grup</label>
+        <input type="text" id="nama_grup" name="nama_grup" value="{{nama_grup}}" required>
+
+        <label for="id_agensi">Agensi</label>
+        <select id="id_agensi" name="id_agensi" required>
+            {{OPTIONS_AGENSI}}
+        </select>
+
+        <label for="tahun_debut">Tahun Debut</label>
+        <input type="number" id="tahun_debut" name="tahun_debut" min="1990" step="1" value="{{tahun_debut}}" required>
+
+        <label for="konsep">Konsep</label>
+        <input type="text" id="konsep" name="konsep" value="{{konsep}}" required>
+
+        <div class="actions">
+            <button class="btn btn-primary" type="submit">{{submit}}</button>
+            <a class="btn" href="index.php?entity=grup">Batal</a>
+        </div>
+    </form>
+</section>

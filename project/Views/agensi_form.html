@@ -1,0 +1,20 @@
+<section class="card narrow">
+    <h1>{{judul}}</h1>
+    <form method="post" action="index.php?entity=agensi&amp;action={{action}}">
+        <input type="hidden" name="id" value="{{id}}">
+
+        <label for="nama_agensi">Nama Agensi</label>
+        <input type="text" id="nama_agensi" name="nama_agensi" value="{{nama_agensi}}" required>
+
+        <label for="tahun_berdiri">Tahun Berdiri</label>
+        <input type="number" id="tahun_berdiri" name="tahun_berdiri" min="1950" step="1" value="{{tahun_berdiri}}" required>
+
+        <label for="kota">Kota</label>
+        <input type="text" id="kota" name="kota" value="{{kota}}" required>
+
+        <div class="actions">
+            <button class="btn btn-primary" type="submit">{{submit}}</button>
+            <a class="btn" href="index.php?entity=agensi">Batal</a>
+        </div>
+    </form>
+</section>

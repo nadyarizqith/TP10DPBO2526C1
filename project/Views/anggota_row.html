@@ -1,0 +1,15 @@
+<tr>
+    <td>{{no}}</td>
+    <td><strong>{{nama_panggung}}</strong><br><span class="muted">{{nama_asli}}</span></td>
+    <td>{{posisi}}</td>
+    <td><span class="badge {{status_class}}">{{status}}</span></td>
+    <td>{{grup_label}}</td>
+    <td>{{lama_trainee}}<br><span class="muted">masuk {{tahun_masuk_trainee}}</span></td>
+    <td class="aksi">
+        <a class="btn btn-edit" href="index.php?entity=anggota&amp;action=edit&amp;id={{id}}">Edit</a>
+        <form class="inline" method="post" action="index.php?entity=anggota&amp;action=delete" onsubmit="return confirm('Hapus anggota ini?');">
+            <input type="hidden" name="id" value="{{id}}">
+            <button class="btn btn-danger" type="submit">Hapus</button>
+        </form>
+    </td>
+</tr>
