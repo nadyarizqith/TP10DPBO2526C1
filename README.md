@@ -62,6 +62,9 @@ README.md
 4. Buka `http://localhost/project/` (atau `http://localhost:8000`).
 
 ## 7. Dokumentasi
-<video controls src="dokumentasi/Data Grup - K-Agency - Google Chrome 2026-12-09 21-34-17.mp4" title="Title"></video>
+view grup: ![alt text](image.png)
+anggota: ![alt text](<dokumentasi/Screenshot 2026-12-09 222943.png>) ![alt text](<dokumentasi/Screenshot 2026-12-09 222959.png>) ![alt text](<dokumentasi/Screenshot 2026-12-09 223012.png>) ![alt text](<dokumentasi/Screenshot 2026-12-09 223023.png>)
+album: ![alt text](<dokumentasi/Screenshot 2026-12-09 223034.png>)
+agensi: ![alt text](<dokumentasi/Screenshot 2026-12-09 223043.png>)
 
-ver yt: https://youtu.be/xnwkh2o6yns
+record ver yt (karna gabisa upload video ke github): https://youtu.be/xnwkh2o6yns
